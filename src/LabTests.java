@@ -21,7 +21,7 @@ public class LabTests {
     }
 
     private static void normalCases() {
-        System.out.println("--- Normal ---");
+        System.out.println(" Normal ");
         Artist artist = new Artist("Aru Nova", "pop", 2018);
         check("artist toString with a year", artist.toString().equals("Aru Nova (pop, since 2018)"));
 
@@ -54,7 +54,7 @@ public class LabTests {
     }
 
     private static void boundaryCases() {
-        System.out.println("--- Boundary ---");
+        System.out.println(" Boundary ");
         check("debut years 1900 and 2026 are kept",
                 new Artist("X", "pop", 1900).getDebutYear() == 1900
                         && new Artist("X", "pop", 2026).getDebutYear() == 2026);
@@ -88,7 +88,7 @@ public class LabTests {
     }
 
     private static void invalidCases() {
-        System.out.println("--- Invalid ---");
+        System.out.println(" Invalid ");
         Artist bad = new Artist(null, "  ", -1);
         check("invalid artist becomes unknown", bad.toString().equals("Unknown artist (other)"));
         check("unknown debut year is never active", !bad.isActiveIn(2020));
@@ -113,7 +113,7 @@ public class LabTests {
     }
 
     private static void copyCases() {
-        System.out.println("--- Copy ---");
+        System.out.println(" Copy ");
         Playlist p = new Playlist("P", 5);
         Song song = new Song("S", null, 10);
         p.add(song);
