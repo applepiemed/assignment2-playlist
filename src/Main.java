@@ -4,9 +4,9 @@ public class Main {
         Artist aru = new Artist("Aru Nova", "pop", 2018);
         Artist steppe = new Artist("Steppe Echo", "rock", 2009);
         Song lights = new Song("City Lights", aru, 185);
-        Song rain = new Song("Morning Rain", aru, 214); // same artist object as City Lights
+        Song rain = new Song("Morning Rain", aru, 214);
         Song road = new Song("Long Road", steppe, 247);
-        Song mine = new Song("YOUR NAME", steppe, 200); // TODO: write your own name here
+        Song mine = new Song("Anibem", steppe, 200);
 
         System.out.println(aru);
         System.out.println(steppe);
