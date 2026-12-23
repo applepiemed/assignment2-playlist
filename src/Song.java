@@ -52,7 +52,6 @@ public class Song {
         plays++;
     }
 
-    // At most one like per play.
     public boolean like() {
         if (likes == plays) {
             return false;
