@@ -24,6 +24,7 @@ Output of `Main`:
 All tests passing:
 
 ![Tests](docs/screenshots/tests.jpg)
+![Tests](docs/screenshots/tests2.jpg)
 
 ## 3. Questions
 
@@ -37,7 +38,7 @@ The playlist does not create the song. The song is created outside, in Main, and
 
 **One bug I met and how I fixed it**
 
-My first version of remove() was wrong: I did not shift the songs after the removed one. I noticed it when I ran the program and looked at what was in the array after a remove. I fixed the condition and the shift, and then checked it again.
+The README linked to screenshots that were not in the repository, so GitHub did not show them. I noticed it when I opened the repository page after a push. I added the image files to docs/screenshots, checked that the names matched the README, and pushed again.
 
 ## 4. AI use
 
